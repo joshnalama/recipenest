@@ -1,0 +1,26 @@
+.chef-card { border-radius: var(--radius); overflow: hidden; }
+
+.chef-card-img-wrap { position: relative; height: 220px; overflow: hidden; }
+.chef-card-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.chef-card:hover .chef-card-img { transform: scale(1.06); }
+
+.chef-card-overlay {
+  position: absolute; inset: 0; background: rgba(0,0,0,0.45);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity var(--transition);
+}
+.chef-card:hover .chef-card-overlay { opacity: 1; }
+
+.chef-card-body { padding: 18px; }
+.chef-card-name { font-size: 17px; font-weight: 700; margin-bottom: 8px; color: var(--dark); }
+.chef-card-specialty { margin-bottom: 8px; }
+.chef-card-location { font-size: 13px; color: var(--text-light); margin-bottom: 8px; }
+.chef-card-bio { font-size: 13px; color: var(--text-light); line-height: 1.6; margin-bottom: 14px; }
+
+.chef-card-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  border-top: 1px solid var(--border); padding-top: 12px;
+}
+.chef-card-recipes { font-size: 13px; color: var(--text-light); }
+.chef-card-link { font-size: 13px; font-weight: 600; color: var(--primary); }
+.chef-card-link:hover { text-decoration: underline; }

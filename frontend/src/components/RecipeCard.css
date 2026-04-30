@@ -1,0 +1,40 @@
+.recipe-card { border-radius: var(--radius); overflow: hidden; }
+
+.recipe-card-img-wrap { position: relative; height: 200px; overflow: hidden; }
+.recipe-card-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.recipe-card:hover .recipe-card-img { transform: scale(1.05); }
+.recipe-card-difficulty { position: absolute; top: 10px; right: 10px; }
+
+.recipe-card-body { padding: 16px; }
+.recipe-card-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.recipe-card-time { font-size: 12px; color: var(--text-light); }
+
+.recipe-card-title { font-size: 16px; font-weight: 700; margin-bottom: 6px; line-height: 1.4; }
+.recipe-card-title a { color: var(--dark); }
+.recipe-card-title a:hover { color: var(--primary); }
+
+.recipe-card-chef { font-size: 13px; color: var(--text-light); margin-bottom: 10px; }
+.recipe-card-chef a { color: var(--primary); font-weight: 500; }
+.recipe-card-chef a:hover { text-decoration: underline; }
+
+.recipe-card-desc { margin-bottom: 12px; }
+.recipe-card-desc p { font-size: 13px; color: var(--text-light); line-height: 1.6; }
+.read-more-btn {
+  background: none; border: none; color: var(--primary);
+  font-size: 12px; font-weight: 600; padding: 4px 0; cursor: pointer;
+}
+.read-more-btn:hover { text-decoration: underline; }
+
+/* Social Share */
+.recipe-card-share { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--border); padding-top: 12px; }
+.share-label { font-size: 12px; color: var(--text-light); font-weight: 600; }
+.share-btn {
+  width: 28px; height: 28px; border-radius: 50%; border: none;
+  font-size: 12px; font-weight: 700; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: transform var(--transition), opacity var(--transition);
+}
+.share-btn:hover { transform: scale(1.15); opacity: 0.85; }
+.share-btn.fb { background: #1877f2; color: #fff; }
+.share-btn.tw { background: #000; color: #fff; font-size: 11px; }
+.share-btn.wa { background: #25d366; color: #fff; font-size: 14px; }

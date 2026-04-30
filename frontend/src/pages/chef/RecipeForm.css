@@ -1,0 +1,10 @@
+.recipe-form-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px;
+}
+.recipe-form-grid .span-2 { grid-column: span 2; }
+.form-actions { display: flex; gap: 12px; margin-top: 8px; }
+
+@media (max-width: 600px) {
+  .recipe-form-grid { grid-template-columns: 1fr; }
+  .recipe-form-grid .span-2 { grid-column: span 1; }
+}

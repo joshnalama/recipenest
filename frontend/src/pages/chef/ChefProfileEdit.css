@@ -1,0 +1,7 @@
+.profile-form-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px;
+}
+.form-actions { display: flex; gap: 12px; margin-top: 8px; }
+@media (max-width: 600px) {
+  .profile-form-grid { grid-template-columns: 1fr; }
+}

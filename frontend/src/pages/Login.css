@@ -1,0 +1,177 @@
+/* ── Login Page Layout ───────────────────────────────────────────────────── */
+.login-page {
+  min-height: calc(100vh - 140px);
+  display: flex;
+  background: linear-gradient(135deg, #f5f5f5 0%, #ffe8d6 100%);
+}
+
+/* Left side — form */
+.login-form-side {
+  width: 420px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 32px;
+  background: #fff;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.06);
+  z-index: 1;
+}
+
+/* Right side — users table */
+.login-users-side {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  padding: 24px;
+}
+
+/* ── Users Panel ─────────────────────────────────────────────────────────── */
+.users-panel {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.users-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  border-bottom: 2px solid var(--border);
+  background: linear-gradient(135deg, var(--dark) 0%, var(--dark2) 100%);
+  color: #fff;
+}
+.users-panel-header h3 { font-size: 17px; font-weight: 700; }
+.users-count {
+  background: var(--primary);
+  color: #fff;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.users-table-wrap {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+/* ── Users Table ─────────────────────────────────────────────────────────── */
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.users-table th {
+  position: sticky;
+  top: 0;
+  background: #f8f8f8;
+  padding: 10px 14px;
+  text-align: left;
+  font-weight: 700;
+  color: var(--text-light);
+  border-bottom: 2px solid var(--border);
+  white-space: nowrap;
+  z-index: 2;
+}
+.users-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: middle;
+}
+.users-table-row:hover td { background: var(--primary-lt); }
+.users-table-row:last-child td { border-bottom: none; }
+
+.ul-num { color: var(--text-light); font-weight: 600; width: 32px; }
+
+.ul-chef-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 160px;
+}
+.ul-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--primary);
+  flex-shrink: 0;
+}
+.ul-chef-cell strong { display: block; font-size: 13px; color: var(--dark); }
+.ul-recipes { display: block; font-size: 11px; color: var(--text-light); margin-top: 1px; }
+
+.ul-email {
+  color: var(--text-light);
+  font-size: 12px;
+  max-width: 180px;
+  word-break: break-all;
+}
+
+.ul-empty { color: #ccc; }
+
+/* Status badges */
+.ul-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.ul-approved  { background: #d4edda; color: #155724; }
+.ul-pending   { background: #fff3cd; color: #856404; }
+.ul-suspended { background: #fde8e8; color: #721c24; }
+
+.ul-fill-btn { font-size: 12px; padding: 5px 10px; white-space: nowrap; }
+
+/* Panel footer */
+.users-panel-footer {
+  padding: 12px 20px;
+  border-top: 1px solid var(--border);
+  background: #fafafa;
+  font-size: 12px;
+  color: var(--text-light);
+}
+.users-panel-footer code {
+  background: var(--primary-lt);
+  color: var(--primary);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+/* Password toggle */
+.pwd-wrap { position: relative; }
+.pwd-wrap .form-control { padding-right: 44px; }
+.pwd-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+/* ── Responsive ──────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .login-page { flex-direction: column; }
+  .login-form-side {
+    width: 100%;
+    box-shadow: none;
+    border-bottom: 1px solid var(--border);
+    padding: 32px 20px;
+  }
+  .login-users-side { padding: 16px; }
+}
